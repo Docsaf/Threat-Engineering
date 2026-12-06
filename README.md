@@ -23,3 +23,9 @@ The AI dimension is treated with the seriousness it now demands. This portfolio'
 2. Sanitized always. Roles, not names; patterns, not tenants; methods, not client details.
 3. Sources credited, never reproduced. We point to the authoritative source and add our practice.
 4. Humans decide, agents draft. The portfolio practices the governance it preaches.
+
+## Learning with Hacking the Workforce
+
+New to security operations? Start with `training/azure-soc-14-days`, Week 1, Day 1 of "Cloud in 14 Days". Write up what you learn as a lab in your own portfolio ([template and Lab 00 here](https://github.com/Docsaf/github-portfolio)).
+
+Part of [Hacking the Workforce](https://www.hackingtheworkforce.org) coaching and the ACCESS Granted path.
